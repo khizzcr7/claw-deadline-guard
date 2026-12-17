@@ -1,0 +1,25 @@
+{
+  "bin": {
+    "claw-deadline-guard": "src/cli.mjs"
+  },
+  "description": "OpenClaw skill that watches deadlines from calendars, task lists and challenge feeds, remembers what it has already flagged, and drafts ready-to-send reminders before anything slips.",
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "openclaw",
+    "skill",
+    "deadlines",
+    "reminders",
+    "automation"
+  ],
+  "license": "MIT",
+  "name": "claw-deadline-guard",
+  "scripts": {
+    "check": "node src/cli.mjs check",
+    "demo": "node demo/run-demo.mjs",
+    "test": "node --test test/guard.test.mjs"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}

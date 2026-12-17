@@ -1,0 +1,5 @@
+.guard-state.json
+demo/.demo-state.json
+demo/frames/
+demo/frame-check.png
+node_modules/

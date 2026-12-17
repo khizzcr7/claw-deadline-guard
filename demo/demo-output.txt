@@ -1,0 +1,66 @@
+Claw Deadline Guard demo — mock data, fixed clock Thu 17 Dec 2026 08:09 PKT
+
+===== RUN 1: first check, everything is new (exit 1) =====
+Claw Deadline Guard — daily brief
+
+OVERDUE (1)
+- Pay quarterly hosting invoice [NEW] — due Wed 16 Dec, 11:59 pm (Asia/Karachi) [tasks]
+  Invoice INV-1042 in billing portal
+
+DUE WITHIN 48 HOURS (1)
+- Submit conference talk proposal [NEW] — due Fri 18 Dec, 6:00 pm (Asia/Karachi) [tasks]
+  Abstract + speaker bio, 300 words max
+
+DUE THIS WEEK (2)
+- Team demo rehearsal [NEW] — due Sat 19 Dec, 9:30 am (Asia/Karachi) [calendar]
+  Bring the sandbox build and the two-minute script
+- Renew domain example.dev [NEW] — due Tue 22 Dec, 9:00 am (Asia/Karachi) [tasks]
+  Auto-renew is off
+
+LATER (3)
+- OpenClaw Challenge: Round 2 submission [NEW] — due Thu 24 Dec, 12:59 pm (Asia/Karachi) [challenges]
+  https://dev.to/challenges/openclaw-2026-12-16
+- Example writing challenge submission [NEW] — due Mon 28 Dec, 12:59 pm (Asia/Karachi) [challenges]
+  https://dev.to/challenges
+- Quarterly planning session [NEW] — due Wed 30 Dec, 2:00 pm (Asia/Karachi) [calendar]
+  Draft goals doc beforehand
+
+Action needed: 2 item(s) overdue or due within 48 hours.
+
+--- short message (for WhatsApp / chat delivery) ---
+Deadline Guard: 2 urgent — Pay quarterly hosting invoice (Wed 16 Dec, 11:59 pm (Asia/Karachi)); Submit conference talk proposal (Fri 18 Dec, 6:00 pm (Asia/Karachi)).
+
+State: 7 new, 0 changed, 7 total tracked.
+
+
+===== RUN 2: next morning, known items stay quiet, urgent ones still escalate (exit 1) =====
+Claw Deadline Guard — daily brief
+
+OVERDUE (1)
+- Pay quarterly hosting invoice — due Wed 16 Dec, 11:59 pm (Asia/Karachi) [tasks]
+  Invoice INV-1042 in billing portal
+
+DUE WITHIN 48 HOURS (1)
+- Submit conference talk proposal — due Fri 18 Dec, 6:00 pm (Asia/Karachi) [tasks]
+  Abstract + speaker bio, 300 words max
+
+DUE THIS WEEK (2)
+- Team demo rehearsal — due Sat 19 Dec, 9:30 am (Asia/Karachi) [calendar]
+  Bring the sandbox build and the two-minute script
+- Renew domain example.dev — due Tue 22 Dec, 9:00 am (Asia/Karachi) [tasks]
+  Auto-renew is off
+
+LATER (3)
+- OpenClaw Challenge: Round 2 submission — due Thu 24 Dec, 12:59 pm (Asia/Karachi) [challenges]
+  https://dev.to/challenges/openclaw-2026-12-16
+- Example writing challenge submission — due Mon 28 Dec, 12:59 pm (Asia/Karachi) [challenges]
+  https://dev.to/challenges
+- Quarterly planning session — due Wed 30 Dec, 2:00 pm (Asia/Karachi) [calendar]
+  Draft goals doc beforehand
+
+Action needed: 2 item(s) overdue or due within 48 hours.
+
+--- short message (for WhatsApp / chat delivery) ---
+Deadline Guard: 2 urgent — Pay quarterly hosting invoice (Wed 16 Dec, 11:59 pm (Asia/Karachi)); Submit conference talk proposal (Fri 18 Dec, 6:00 pm (Asia/Karachi)).
+
+State: 0 new, 0 changed, 7 total tracked.

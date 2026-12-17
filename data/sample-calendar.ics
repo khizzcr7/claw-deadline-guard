@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claw Deadline Guard//Demo//EN
+BEGIN:VEVENT
+UID:demo-1@example.dev
+DTSTART:20261219T043000Z
+SUMMARY:Team demo rehearsal
+DESCRIPTION:Bring the sandbox build and the two-minute script
+END:VEVENT
+BEGIN:VEVENT
+UID:demo-2@example.dev
+DTSTART:20261230T090000Z
+SUMMARY:Quarterly planning session
+DESCRIPTION:Draft goals doc beforehand
+END:VEVENT
+END:VCALENDAR
